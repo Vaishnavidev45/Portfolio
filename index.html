@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>Vaishnavi Gupta — Frontend Developer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="styles.css"/>
+</head>
+
+<body>
+
+<canvas id="bgCanvas"></canvas>
+
+<div class="toast" id="toast">Email copied</div>
+
+<button id="back-top" aria-label="Back to top">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 15l-6-6-6 6"/></svg>
+</button>
+
+<nav id="navbar">
+  <a href="#hero" class="nav-mark">vaishnavi<span>.</span></a>
+  <ul class="nav-center">
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#certs">Certs</a></li>
+    <li><a href="#hackathons">Hackathons</a></li>
+    <li><a href="#education">Education</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <button class="hamburger" id="hamburger" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#about" class="mm-link">About</a>
+  <a href="#skills" class="mm-link">Skills</a>
+  <a href="#projects" class="mm-link">Projects</a>
+  <a href="#certs" class="mm-link">Certs</a>
+  <a href="#hackathons" class="mm-link">Hackathons</a>
+  <a href="#education" class="mm-link">Education</a>
+  <a href="#contact" class="mm-link">Contact</a>
+</div>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-grid">
+    <div class="intro-sequence" id="introSequence" aria-label="Introduction">
+      <p class="intro-line" data-delay="0">Hello, I'm Vaishnavi Gupta.</p>
+      <p class="intro-line" data-delay="1">AWS certified, building since first year.</p>
+      <p class="intro-line" data-delay="2">I design for problems people actually run into — not problems that demo well.</p>
+      <p class="intro-line" data-delay="3">Two of those ideas are now live products, not just prototypes.</p>
+      <p class="intro-line" data-delay="4">Here's what that looks like.</p>
+    </div>
+
+    <div class="hero-copy" id="heroCopy">
+      <span class="hero-kicker">Open to frontend internships</span>
+      <h1 class="hero-title">I build things people actually <em>need</em>, not just things that demo well.</h1>
+      <p class="hero-desc">I'm <strong>Vaishnavi Gupta</strong>, a student at KIET. Most of my work starts from a problem I've personally run into — women navigating unfamiliar routes at night, families unsure if their tap water is safe — and ends as something live, mapped, and usable.</p>
+      <div class="hero-actions">
+        <a href="#projects" class="btn-primary">Look at my work
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17L17 7M7 7h10v10"/></svg>
+        </a>
+        <a href="#contact" class="btn-text">or just say hi →</a>
+      </div>
+      <div class="hero-facts">
+        <div><div class="hfact-num">3</div><div class="hfact-label">Live products shipped</div></div>
+        <div><div class="hfact-num">8.8</div><div class="hfact-label">CGPA, B.Tech</div></div>
+        <div><div class="hfact-num">200+</div><div class="hfact-label">Teams outranked at SIH</div></div>
+        <div><div class="hfact-num">5</div><div class="hfact-label">Certifications earned</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="container">
+    <div class="split">
+      <div class="about-card reveal-left">
+        <div class="about-avatar">VG</div>
+        <h3>Vaishnavi Gupta</h3>
+        <p class="about-role">Frontend Developer, KIET Group of Institution</p>
+        <div class="about-meta">
+          <div class="meta-item"><div class="meta-icon">@</div><a href="mailto:vaishnavigupta653@gmail.com">vaishnavigupta653@gmail.com</a></div>
+          <div class="meta-item"><div class="meta-icon">#</div>+91 70686 21860</div>
+          <div class="meta-item"><div class="meta-icon">○</div>India, open to remote</div>
+          <div class="meta-item"><div class="meta-icon">◇</div>B.Tech, CGPA 8.8</div>
+        </div>
+      </div>
+      <div class="reveal-right">
+        <span class="tab-label">About</span>
+        <h2 class="section-h">I'd rather ship something small that works than something big that doesn't.</h2>
+        <div class="about-body" style="margin-top:1.8rem">
+          <p>Both of my main projects came from noticing a gap rather than picking a topic off a list. <strong style="color:var(--ink);font-weight:600">She Raksha</strong> maps the safest route home and surfaces nearby help in one tap. <strong style="color:var(--ink);font-weight:600">Jaldristi</strong> takes a physical TDS sensor and turns its readings into a live map people can actually check before drinking the water.</p>
+          <p>I like the part of frontend work that sits closest to real use — wiring a sensor to a dashboard, getting a map to load fast on a bad connection, making an emergency button impossible to miss. That's also what took She Raksha to the final round of Smart India Hackathon, against 200+ other teams.</p>
+        </div>
+        <div class="quote-block">If it doesn't help someone do something faster, safer, or with more confidence, I'm probably building the wrong thing.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+  <div class="container">
+    <span class="tab-label reveal">Skills</span>
+    <h2 class="section-h reveal">What I actually reach for when building.</h2>
+    <div class="skills-layout" style="margin-top:2.5rem">
+      <div class="skills-cats reveal-left">
+        <button class="skill-cat active" data-cat="frontend"><span class="cat-dot"></span>Frontend Development</button>
+        <button class="skill-cat" data-cat="frameworks"><span class="cat-dot"></span>Frameworks &amp; APIs</button>
+        <button class="skill-cat" data-cat="tools"><span class="cat-dot"></span>Tools &amp; Workflow</button>
+        <button class="skill-cat" data-cat="cs"><span class="cat-dot"></span>CS Fundamentals</button>
+        <button class="skill-cat" data-cat="cloud"><span class="cat-dot"></span>Cloud, AWS</button>
+      </div>
+      <div>
+        <div class="skills-bars reveal-right" id="skillBars"></div>
+        <p class="skill-note" id="skillNote"></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+  <div class="container">
+    <span class="tab-label reveal">Projects</span>
+    <h2 class="section-h reveal">Three things I've built and kept building.</h2>
+    <div class="proj-grid" style="margin-top:2.5rem">
+      <div class="proj-card reveal">
+        <div class="proj-thumb t1">🛡️</div>
+        <div class="proj-body">
+          <div class="proj-top">
+            <span class="proj-label">Women's safety</span>
+            <span class="proj-status">Live</span>
+          </div>
+          <h3>She Raksha</h3>
+          <p>Plots the safest route home, surfaces nearby police stations, hospitals and metro stops, and lets people report incidents in real time. Built it after one too many conversations about routes that felt unsafe at night.</p>
+          <div class="proj-stack"><span class="tag">JavaScript</span><span class="tag">Leaflet.js</span><span class="tag">Maps API</span><span class="tag">Geolocation</span></div>
+          <div class="proj-footer">
+            <a href="https://sheraskshafinal.vercel.app/" target="_blank" class="proj-link">View live <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M7 7h10v10"/></svg></a>
+            <span class="proj-stat">SIH finalist, 200+ teams</span>
+          </div>
+        </div>
+      </div>
+      <div class="proj-card reveal">
+        <div class="proj-thumb t2">💧</div>
+        <div class="proj-body">
+          <div class="proj-top">
+            <span class="proj-label">Water quality</span>
+            <span class="proj-status">Live</span>
+          </div>
+          <h3>Jaldristi</h3>
+          <p>A physical TDS meter streams live PPM readings into a web dashboard that classifies water safety and plots purity across an area as a heatmap. Anyone nearby can also report what they're seeing.</p>
+          <div class="proj-stack"><span class="tag">JavaScript</span><span class="tag">Leaflet.js</span><span class="tag">TDS sensor</span><span class="tag">REST API</span></div>
+          <div class="proj-footer">
+            <a href="https://jal-v-1.vercel.app/" target="_blank" class="proj-link">View live <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M7 7h10v10"/></svg></a>
+            <span class="proj-stat">Hardware + software</span>
+          </div>
+        </div>
+      </div>
+      <div class="proj-card reveal">
+        <div class="proj-thumb t3">📄</div>
+        <div class="proj-body">
+          <div class="proj-top">
+            <span class="proj-label">Job search tooling</span>
+            <span class="proj-status">Live</span>
+          </div>
+          <h3>ATS Resume Tracker</h3>
+          <p>Built this while applying to internships myself, after getting tired of paywalled or vague "ATS checker" tools. Paste a resume and job description and it shows a match percentage, flags missing keywords, checks for standard sections, and catches basic formatting issues — entirely client-side, no backend.</p>
+          <div class="proj-stack"><span class="tag">React</span><span class="tag">Vite</span><span class="tag">Plain CSS</span><span class="tag">Client-side only</span></div>
+          <div class="proj-footer">
+            <a href="https://ats-iota-rust.vercel.app/" target="_blank" class="proj-link">View live <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M7 7h10v10"/></svg></a>
+            <span class="proj-stat">Built from a real problem</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CERTS -->
+<section id="certs">
+  <div class="container" style="max-width:800px">
+    <span class="tab-label reveal">Certifications</span>
+    <h2 class="section-h reveal">Paper that backs up the work.</h2>
+    <div class="certs-list reveal" style="margin-top:2.2rem">
+      <div class="cert-row">
+        <div><h4>AWS Certified Cloud Practitioner</h4><p>Amazon Web Services — valid May 2026 to May 2029</p></div>
+        <span class="cert-chip chip-aws">AWS</span>
+      </div>
+      <div class="cert-row">
+        <div><h4>Solution Challenge Participant</h4><p>Google Developer Groups</p></div>
+        <span class="cert-chip chip-google">Google</span>
+      </div>
+      <div class="cert-row">
+        <div><h4>AI Bootcamp Certification</h4><p>TensorFlow User Group &amp; Google for Developers</p></div>
+        <span class="cert-chip chip-ai">AI / ML</span>
+      </div>
+      <div class="cert-row">
+        <div><h4>Top Performer, Algo Rush 2026</h4><p>BPIT, New Delhi</p></div>
+        <span class="cert-chip chip-win">Winner</span>
+      </div>
+      <div class="cert-row">
+        <div><h4>Participant, WiCSCon 3.0</h4><p>Ashoka University, Women in Computing</p></div>
+        <span class="cert-chip chip-hack">WiCS</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HACKATHONS -->
+<section id="hackathons">
+  <div class="container">
+    <span class="tab-label reveal">Hackathons</span>
+    <h2 class="section-h reveal">Built fast, under a clock.</h2>
+    <div class="hack-grid" style="margin-top:2.2rem">
+      <div class="hack-card reveal">
+        <h4>Smart India Hackathon</h4>
+        <p>Reached the final round among 200+ teams with She Raksha, built start to finish during the event.</p>
+        <div class="hack-result">National finalist</div>
+      </div>
+      <div class="hack-card reveal">
+        <h4>Algo Rush — BPIT</h4>
+        <p>Recognised as Top Performer at Algo Rush 2026, hosted by BPIT, New Delhi.</p>
+        <div class="hack-result">Top performer</div>
+      </div>
+      <div class="hack-card reveal">
+        <h4>WiCSCon 3.0</h4>
+        <p>Competed at this women-in-computing event held at Ashoka University.</p>
+        <div class="hack-result">Participant</div>
+      </div>
+      <div class="hack-card reveal">
+        <h4>HackFest — Shubhsartra</h4>
+        <p>Worked across a mixed set of challenge tracks outside my usual domain.</p>
+        <div class="hack-result">Participant</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EDUCATION -->
+<section id="education">
+  <div class="container">
+    <span class="tab-label reveal">Education</span>
+    <h2 class="section-h reveal">Where the fundamentals came from.</h2>
+    <div class="edu-list reveal" style="margin-top:2.2rem">
+      <div class="edu-item">
+        <div><h4>B.Tech, Computer Science Engineering</h4><p class="inst">KIET Group of Institution</p><span class="edu-score-pill">CGPA 8.8</span></div>
+        <span class="edu-year-pill">2024 — present</span>
+      </div>
+      <div class="edu-item">
+        <div><h4>Class XII, Science</h4><p class="inst">AIMS International School, CBSE</p><span class="edu-score-pill">90%</span></div>
+        <span class="edu-year-pill">2023 — 2024</span>
+      </div>
+      <div class="edu-item">
+        <div><h4>Class X</h4><p class="inst">AIMS International School, CBSE</p><span class="edu-score-pill">88%</span></div>
+        <span class="edu-year-pill">2021 — 2022</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="container">
+    <div class="contact-inner">
+      <span class="tab-label reveal">Contact</span>
+      <h2 class="section-h reveal">Tell me what you're building.</h2>
+      <p class="reveal" style="color:var(--ink-soft);font-size:0.97rem;line-height:1.75;margin-top:1.2rem">I'm looking for a frontend internship where the work has a real user on the other end of it. If that's what you're hiring for, reach out.</p>
+      <div class="contact-grid reveal">
+        <a class="contact-card email-copy" data-email="vaishnavigupta653@gmail.com">
+          <div class="contact-card-icon">@</div>
+          <div><h4>Email</h4><p>vaishnavigupta653@gmail.com</p></div>
+        </a>
+        <a href="tel:+917068621860" class="contact-card">
+          <div class="contact-card-icon">#</div>
+          <div><h4>Phone</h4><p>+91 70686 21860</p></div>
+        </a>
+        <a href="https://github.com/" target="_blank" class="contact-card">
+          <div class="contact-card-icon">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="#9C9C8E"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.2 11.38.6.11.82-.26.82-.58v-2.17c-3.34.73-4.04-1.61-4.04-1.61-.55-1.4-1.34-1.77-1.34-1.77-1.09-.74.08-.73.08-.73 1.2.09 1.84 1.24 1.84 1.24 1.07 1.83 2.8 1.3 3.49 1 .11-.78.42-1.3.76-1.6-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.14-.3-.54-1.52.12-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 3-.4c1.02 0 2.04.14 3 .4 2.28-1.55 3.29-1.23 3.29-1.23.66 1.66.24 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.63-5.48 5.92.43.37.81 1.1.81 2.22v3.29c0 .32.22.7.82.58C20.56 21.8 24 17.3 24 12c0-6.63-5.37-12-12-12z"/></svg>
+          </div>
+          <div><h4>GitHub</h4><p>View repositories</p></div>
+        </a>
+        <a href="https://linkedin.com/" target="_blank" class="contact-card">
+          <div class="contact-card-icon">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="#9C9C8E"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.36V9h3.41v1.56h.05c.47-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zm1.78 13.02H3.56V9h3.56v11.45zM22.23 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.46c.98 0 1.77-.77 1.77-1.73V1.73C24 .77 23.21 0 22.23 0z"/></svg>
+          </div>
+          <div><h4>LinkedIn</h4><p>Connect with me</p></div>
+        </a>
+        <a href="https://leetcode.com/" target="_blank" class="contact-card">
+          <div class="contact-card-icon">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="#9C9C8E"><path d="M13.483 0a1.374 1.374 0 0 0-.961.438L7.116 6.226l-3.854 4.126a5.266 5.266 0 0 0-1.209 2.104 5.35 5.35 0 0 0-.125.513 5.527 5.527 0 0 0 .062 2.362 5.83 5.83 0 0 0 .349 1.017 5.938 5.938 0 0 0 1.271 1.818l4.277 4.193.039.038c2.248 2.165 5.852 2.133 8.063-.074l2.396-2.392c.54-.54.54-1.414.003-1.955a1.378 1.378 0 0 0-1.951-.003l-2.396 2.392a3.021 3.021 0 0 1-4.205.038l-.02-.019-4.276-4.193c-.652-.64-.972-1.469-.948-2.263a2.68 2.68 0 0 1 .066-.523 2.545 2.545 0 0 1 .619-1.164L9.13 8.114c1.058-1.134 3.204-1.27 4.43-.278l3.501 2.831c.593.48 1.461.387 1.94-.207a1.384 1.384 0 0 0-.207-1.943l-3.5-2.831c-.8-.647-1.766-1.045-2.774-1.202l2.015-2.158A1.384 1.384 0 0 0 13.483 0zm-2.866 12.815a1.38 1.38 0 0 0-1.38 1.382 1.38 1.38 0 0 0 1.38 1.382H20.79a1.38 1.38 0 0 0 1.38-1.382 1.38 1.38 0 0 0-1.38-1.382z"/></svg>
+          </div>
+          <div><h4>LeetCode</h4><p>See my problem solving</p></div>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>Designed and built by <em>Vaishnavi Gupta</em> · 2026</p>
+  <div class="footer-links">
+    <a href="#hero">Top</a>
+    <a href="#projects">Projects</a>
+    <a href="mailto:vaishnavigupta653@gmail.com">Email</a>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+<script src="background.js"></script>
+</body>
+</html>
